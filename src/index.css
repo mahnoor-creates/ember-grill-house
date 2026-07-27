@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply scroll-smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+  body { @apply m-0 bg-char text-ash font-sans text-base leading-relaxed antialiased; }
+  h1, h2, h3, h4 { @apply m-0 font-display text-ash tracking-wide; }
+  a { @apply text-inherit no-underline; }
+  button { @apply font-sans cursor-pointer; }
+  img, svg { @apply block; }
+  :focus-visible { @apply outline outline-2 outline-emberBright outline-offset-[3px]; }
+}
